@@ -85,7 +85,7 @@ I'm a developer interested in creating practical, maintainable software. My publ
       <h3>🌐 <a href="https://github.com/kartikkumawat/portfolio">Personal Portfolio</a></h3>
       <p>Personal portfolio website project.</p>
       <p>
-        <a href="https://kartik-tau.vercel.app/">Live site ↗</a>
+        <a href="https://kartikkumawat.vercel.app/">Live site ↗</a>
         &nbsp;·&nbsp;
         <a href="https://github.com/kartikkumawat/portfolio">Repository ↗</a>
       </p>
@@ -98,13 +98,6 @@ I'm a developer interested in creating practical, maintainable software. My publ
         &nbsp;·&nbsp;
         <a href="https://github.com/kartikkumawat/weather1.1">Version 1.1 ↗</a>
       </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <h3>🧭 <a href="https://github.com/kartikkumawat/html-js-navbar">HTML / JavaScript Navbar</a></h3>
-      <p>A focused front-end repository for a navigation component built with HTML and JavaScript.</p>
-      <p><a href="https://github.com/kartikkumawat/html-js-navbar">Repository ↗</a></p>
     </td>
   </tr>
 </table>
@@ -153,16 +146,9 @@ I'm a developer interested in creating practical, maintainable software. My publ
   - Prompt Design in Vertex AI — Sep 2024
 </details>
 
-## 📈 GitHub Activity
+## 📈 GitHub Contributions
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kartikkumawat&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="Kartik's GitHub statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kartikkumawat&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used languages">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kartikkumawat&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%">
-</p>
+GitHub displays the native contribution calendar on this profile. The animated snake below is generated daily by the repository's GitHub Actions workflow.
 
 <p align="center">
   <strong>Contribution Snake</strong>
