@@ -1,42 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Kartik Kumawat — Developer and Open-source Builder</title>
-  <desc id="desc">Dark navy developer banner with a subtle grid and abstract code-inspired circuit artwork.</desc>
+  <title id="title">Kartik Kumawat — Web Developer and Open-Source Builder</title>
+  <desc id="desc">A dark navy abstract technology banner with a code-inspired graphic.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="0.58" stop-color="#142943"/>
-      <stop offset="1" stop-color="#163f54"/>
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="0.55" stop-color="#172b46"/>
+      <stop offset="1" stop-color="#123b55"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#67e8f9"/>
-      <stop offset="1" stop-color="#60a5fa"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#43d9bd"/>
+      <stop offset="1" stop-color="#5aa9ff"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#b7d8ee" stroke-opacity=".08" stroke-width="1"/>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#9fb7d3" stroke-opacity=".09" stroke-width="1"/>
     </pattern>
-    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="9" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
-  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
-  <circle cx="1050" cy="36" r="210" fill="#38bdf8" opacity=".07"/>
-  <circle cx="1125" cy="280" r="170" fill="#2dd4bf" opacity=".07"/>
-  <path d="M810 0V70H890V112H1015V150H1160" fill="none" stroke="url(#accent)" stroke-opacity=".44" stroke-width="2"/>
-  <path d="M835 300V238H920V204H1042V170H1200" fill="none" stroke="url(#accent)" stroke-opacity=".32" stroke-width="2"/>
-  <path d="M910 70h42v42h42" fill="none" stroke="#67e8f9" stroke-opacity=".6" stroke-width="2"/>
-  <circle cx="910" cy="70" r="5" fill="#67e8f9" filter="url(#glow)"/>
-  <circle cx="994" cy="112" r="5" fill="#67e8f9" filter="url(#glow)"/>
-  <circle cx="920" cy="238" r="5" fill="#60a5fa" filter="url(#glow)"/>
-  <g transform="translate(880 92)" fill="none" stroke="url(#accent)" stroke-width="2.5" opacity=".9">
-    <path d="M40 0 0 58l40 58M110 0l40 58-40 58M92 10 58 106"/>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="1030" cy="35" r="210" fill="#4ca8c8" opacity=".07"/>
+  <circle cx="1080" cy="270" r="170" fill="#43d9bd" opacity=".06"/>
+  <g opacity=".55" fill="none" stroke="url(#accent)" stroke-width="2">
+    <path d="M760 65h112l30 30h90"/>
+    <path d="M830 130h80l25-25h155"/>
+    <path d="M780 210h160l34-34h110"/>
+    <path d="M930 250h85l28-28h76"/>
+    <circle cx="760" cy="65" r="5" fill="#43d9bd"/>
+    <circle cx="992" cy="95" r="5" fill="#5aa9ff"/>
+    <circle cx="1090" cy="105" r="5" fill="#43d9bd"/>
+    <circle cx="974" cy="176" r="5" fill="#5aa9ff"/>
+    <circle cx="1043" cy="222" r="5" fill="#43d9bd"/>
   </g>
-  <g transform="translate(76 63)">
-    <rect x="0" y="0" width="7" height="166" rx="3.5" fill="url(#accent)"/>
-    <text x="34" y="75" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="-1.8">Kartik Kumawat</text>
-    <text x="37" y="119" fill="#c5d8e8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" letter-spacing="2.3">DEVELOPER  ·  OPEN-SOURCE BUILDER</text>
-    <text x="37" y="157" fill="#8fdcf0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing=".7">Code intelligence · Systems · Developer tools</text>
+  <g transform="translate(825 72)" opacity=".8">
+    <rect x="0" y="0" width="270" height="150" rx="15" fill="#0b1422" stroke="#6da4c5" stroke-opacity=".45"/>
+    <circle cx="20" cy="18" r="4" fill="#ff6b6b"/>
+    <circle cx="35" cy="18" r="4" fill="#ffd166"/>
+    <circle cx="50" cy="18" r="4" fill="#43d9bd"/>
+    <path d="M24 58l-12 12 12 12M46 82l12-12-12-12" fill="none" stroke="#5aa9ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M78 59h96M78 78h140M24 113h190" stroke="#43d9bd" stroke-width="4" stroke-linecap="round" opacity=".8"/>
   </g>
-  <rect x="76" y="252" width="1048" height="1" fill="#d6edf8" opacity=".2"/>
+  <text x="72" y="118" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700">Kartik Kumawat</text>
+  <rect x="74" y="145" width="78" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="74" y="190" fill="#c7d7e8" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="2">WEB DEVELOPER  •  OPEN-SOURCE BUILDER</text>
+  <text x="74" y="232" fill="#92abc5" font-family="Arial, Helvetica, sans-serif" font-size="17">Building practical software and developer tools</text>
 </svg>
